@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 268" width="1200" height="268" role="img" aria-label="Project 2: Multilingual Plant Detection and Ayurvedic Knowledge System">
+  <defs>
+    <linearGradient id="p2Bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B18"/>
+      <stop offset="52%" stop-color="#0D192B"/>
+      <stop offset="100%" stop-color="#141842"/>
+    </linearGradient>
+    <radialGradient id="p2Glow" cx="85%" cy="46%" r="42%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#8B5CF6" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#070B18" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="p2Border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.56"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.52"/>
+    </linearGradient>
+    <linearGradient id="p2Ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="p2Wave" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.16"/>
+    </linearGradient>
+    <clipPath id="p2Clip"><rect x="0" y="0" width="1200" height="268" rx="20" ry="20"/></clipPath>
+  </defs>
+  <style>
+    .t-bold { font-family: 'Segoe UI', -apple-system, Roboto, Arial, sans-serif; font-weight: 800; }
+    .t-semi { font-family: 'Segoe UI', -apple-system, Roboto, Arial, sans-serif; font-weight: 600; }
+    .t-reg  { font-family: 'Segoe UI', -apple-system, Roboto, Arial, sans-serif; font-weight: 400; }
+    .t-mono { font-family: 'Cascadia Code', 'Fira Code', ui-monospace, monospace; font-weight: 600; }
+    .chip   { font-family: 'Segoe UI', -apple-system, Roboto, Arial, sans-serif; font-weight: 600; }
+    @keyframes p2Shift { 0% { transform: translateX(-600px); } 100% { transform: translateX(0px); } }
+    @keyframes p2Pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.38; } }
+    .w { animation: p2Shift 17s linear infinite; }
+    .pulse { animation: p2Pulse 2.3s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#p2Clip)">
+    <rect x="0" y="0" width="1200" height="268" fill="url(#p2Bg)"/>
+    <rect x="0" y="0" width="1200" height="268" fill="url(#p2Glow)"/>
+    <g class="w">
+      <path d="M0,236 C150,254 300,218 450,236 C600,254 750,218 900,236 C1050,254 1200,218 1350,236 C1500,254 1650,218 1800,236 L1800,268 L0,268 Z" fill="url(#p2Wave)"/>
+    </g>
+
+    <!-- Left Content -->
+    <rect x="34" y="24" width="286" height="26" rx="13" fill="#0D2528" stroke="#10B981" stroke-opacity="0.48" stroke-width="1"/>
+    <circle class="pulse" cx="49" cy="37" r="4" fill="#10B981"/>
+    <text x="61" y="41.5" class="t-mono" font-size="11" fill="#6EE7B7" letter-spacing="0.6">02 • DEEP LEARNING RESEARCH</text>
+
+    <text x="34" y="82" class="t-bold" font-size="24" fill="#F8FAFC">Multilingual Plant Detection &amp; Ayurvedic Knowledge System</text>
+
+    <text x="34" y="112" class="t-reg" font-size="14.5" fill="#CBD5E1">Deep learning vision system identifying 11 Ayurvedic medicinal plant species from leaf images</text>
+    <text x="34" y="133" class="t-reg" font-size="14.5" fill="#CBD5E1">with botanical profiles &amp; medicinal uses in English and Kannada via interactive Gradio UI.</text>
+
+    <rect x="34" y="150" width="772" height="42" rx="10" fill="#0F172A" fill-opacity="0.74" stroke="#A855F7" stroke-opacity="0.26" stroke-width="1"/>
+    <rect x="34" y="150" width="4" height="42" rx="2" fill="#A855F7"/>
+    <text x="48" y="176" class="t-semi" font-size="13.2" fill="#E9D5FF">Balanced 5,500-image dataset (500/class) • ResNet50 Stratified 5-Fold CV • Conference paper submitted</text>
+
+    <g>
+      <rect x="34" y="206" width="73" height="28" rx="9" fill="#112529" fill-opacity="0.88" stroke="#10B981" stroke-opacity="0.42" stroke-width="1"/>
+      <text x="70.5" y="224.5" text-anchor="middle" class="chip" font-size="12" fill="#D1FAE5">Python</text>
+      <rect x="116" y="206" width="102" height="28" rx="9" fill="#112529" fill-opacity="0.88" stroke="#10B981" stroke-opacity="0.42" stroke-width="1"/>
+      <text x="167.0" y="224.5" text-anchor="middle" class="chip" font-size="12" fill="#D1FAE5">TensorFlow</text>
+      <rect x="227" y="206" width="88" height="28" rx="9" fill="#112529" fill-opacity="0.88" stroke="#10B981" stroke-opacity="0.42" stroke-width="1"/>
+      <text x="271.0" y="224.5" text-anchor="middle" class="chip" font-size="12" fill="#D1FAE5">ResNet50</text>
+      <rect x="324" y="206" width="73" height="28" rx="9" fill="#112529" fill-opacity="0.88" stroke="#10B981" stroke-opacity="0.42" stroke-width="1"/>
+      <text x="360.5" y="224.5" text-anchor="middle" class="chip" font-size="12" fill="#D1FAE5">Gradio</text>
+      <rect x="406" y="206" width="177" height="28" rx="9" fill="#112529" fill-opacity="0.88" stroke="#10B981" stroke-opacity="0.42" stroke-width="1"/>
+      <text x="494.5" y="224.5" text-anchor="middle" class="chip" font-size="12" fill="#D1FAE5">Stratified 5-Fold CV</text>
+      <rect x="592" y="206" width="154" height="28" rx="9" fill="#112529" fill-opacity="0.88" stroke="#10B981" stroke-opacity="0.42" stroke-width="1"/>
+      <text x="669.0" y="224.5" text-anchor="middle" class="chip" font-size="12" fill="#D1FAE5">English &amp; Kannada</text>
+    </g>
+
+    <!-- Right Animated Accuracy Ring Card -->
+    <g transform="translate(840, 24)">
+      <rect x="0" y="0" width="326" height="220" rx="16" fill="#0B1224" fill-opacity="0.88" stroke="#10B981" stroke-opacity="0.36" stroke-width="1.2"/>
+      <text x="18" y="28" class="t-mono" font-size="11" fill="#6EE7B7" letter-spacing="0.7">RESNET50 VALIDATION METRICS</text>
+
+      <!-- Orbital Accuracy Gauge -->
+      <g transform="translate(96, 124)">
+        <circle cx="0" cy="0" r="64" fill="none" stroke="#1E293B" stroke-width="8"/>
+        <circle cx="0" cy="0" r="64" fill="none" stroke="url(#p2Ring)" stroke-width="8" stroke-linecap="round" stroke-dasharray="395 10" transform="rotate(-90)"/>
+        <circle cx="0" cy="0" r="73" fill="none" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="5 9" opacity="0.5">
+          <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="18s" repeatCount="indefinite"/>
+        </circle>
+        <text x="0" y="-2" text-anchor="middle" class="t-bold" font-size="23" fill="#F8FAFC">99.29%</text>
+        <text x="0" y="18" text-anchor="middle" class="t-mono" font-size="10" fill="#6EE7B7">MEAN VAL ACC</text>
+      </g>
+
+      <!-- Side Metrics -->
+      <rect x="190" y="52" width="118" height="44" rx="10" fill="#15223B" stroke="#10B981" stroke-opacity="0.32" stroke-width="1"/>
+      <text x="249" y="72" text-anchor="middle" class="t-bold" font-size="15" fill="#6EE7B7">11 Species</text>
+      <text x="249" y="88" text-anchor="middle" class="t-mono" font-size="9.5" fill="#94A3B8">5,500 IMAGES</text>
+
+      <rect x="190" y="106" width="118" height="44" rx="10" fill="#15223B" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1"/>
+      <text x="249" y="126" text-anchor="middle" class="t-bold" font-size="14" fill="#7DD3FC">EN &amp; KN</text>
+      <text x="249" y="142" text-anchor="middle" class="t-mono" font-size="9.5" fill="#94A3B8">BILINGUAL UI</text>
+
+      <rect x="190" y="160" width="118" height="44" rx="10" fill="#1D163A" stroke="#A855F7" stroke-opacity="0.42" stroke-width="1"/>
+      <text x="249" y="180" text-anchor="middle" class="t-semi" font-size="12" fill="#E9D5FF">Paper Submitted</text>
+      <text x="249" y="196" text-anchor="middle" class="t-mono" font-size="9.5" fill="#C4B5FD">CONFERENCE</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="266" rx="20" ry="20" fill="none" stroke="url(#p2Border)" stroke-width="1.6"/>
+</svg>

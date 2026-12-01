@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 418" width="1200" height="418" role="img" aria-label="About Deeksha S — AI and Data Science Engineering Overview">
+  <defs>
+    <linearGradient id="abBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B18"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1A1446"/>
+    </linearGradient>
+    <radialGradient id="abGlow1" cx="14%" cy="22%" r="42%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="65%" stop-color="#6366F1" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#070B18" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="abGlow2" cx="88%" cy="76%" r="44%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#10B981" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#070B18" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="abBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.50"/>
+    </linearGradient>
+    <linearGradient id="abTitleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#A5B4FC"/>
+    </linearGradient>
+    <linearGradient id="abWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="abWave2" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.12"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="barPink" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="barGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="abClip">
+      <rect x="0" y="0" width="1200" height="418" rx="20" ry="20"/>
+    </clipPath>
+    <clipPath id="barClip1"><rect x="0" y="22" width="340" height="9" rx="4.5"/></clipPath>
+    <clipPath id="barClip2"><rect x="0" y="72" width="330" height="9" rx="4.5"/></clipPath>
+    <clipPath id="barClip3"><rect x="0" y="122" width="318" height="9" rx="4.5"/></clipPath>
+  </defs>
+
+  <style>
+    .t-bold { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif; font-weight: 800; }
+    .t-semi { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif; font-weight: 600; }
+    .t-reg  { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif; font-weight: 400; }
+    .t-mono { font-family: 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-weight: 600; }
+
+    @keyframes abWaveA { 0% { transform: translateX(0px); } 100% { transform: translateX(-600px); } }
+    @keyframes abWaveB { 0% { transform: translateX(-600px); } 100% { transform: translateX(0px); } }
+    @keyframes abPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes abSweep { 0% { transform: translateX(-110px); } 100% { transform: translateX(420px); } }
+    @keyframes abFloat { 0%, 100% { transform: translateY(0px); opacity: 0.45; } 50% { transform: translateY(-6px); opacity: 0.95; } }
+
+    .w1 { animation: abWaveA 16s linear infinite; }
+    .w2 { animation: abWaveB 22s linear infinite; }
+    .pulse { animation: abPulse 2.1s ease-in-out infinite; }
+    .sweep1 { animation: abSweep 3.4s ease-in-out infinite; }
+    .sweep2 { animation: abSweep 3.8s ease-in-out infinite 0.7s; }
+    .sweep3 { animation: abSweep 4.2s ease-in-out infinite 1.4s; }
+    .pt1 { animation: abFloat 4.8s ease-in-out infinite; }
+    .pt2 { animation: abFloat 5.6s ease-in-out infinite 1.2s; }
+  </style>
+
+  <g clip-path="url(#abClip)">
+    <rect x="0" y="0" width="1200" height="418" fill="url(#abBg)"/>
+    <rect x="0" y="0" width="1200" height="418" fill="url(#abGlow1)"/>
+    <rect x="0" y="0" width="1200" height="418" fill="url(#abGlow2)"/>
+
+    <!-- Subtle Floating Particles -->
+    <g>
+      <circle class="pt1" cx="696" cy="48" r="2.6" fill="#38BDF8"/>
+      <circle class="pt2" cx="722" cy="84" r="2.0" fill="#A855F7"/>
+      <circle class="pt1" cx="1158" cy="34" r="2.2" fill="#10B981"/>
+      <circle class="pt2" cx="56" cy="368" r="2.2" fill="#818CF8"/>
+    </g>
+
+    <!-- Gentle Animated Bottom Waves -->
+    <g class="w1">
+      <path d="M0,374 C150,352 300,396 450,374 C600,352 750,396 900,374 C1050,352 1200,396 1350,374 C1500,352 1650,396 1800,374 L1800,418 L0,418 Z" fill="url(#abWave1)"/>
+    </g>
+    <g class="w2">
+      <path d="M0,388 C150,406 300,368 450,388 C600,406 750,368 900,388 C1050,406 1200,368 1350,388 C1500,406 1650,368 1800,388 L1800,418 L0,418 Z" fill="url(#abWave2)"/>
+    </g>
+
+    <!-- LEFT COLUMN: Profile Narrative & 4 Core Pillars -->
+    <g transform="translate(34, 28)">
+      <!-- Eyebrow Pill -->
+      <rect x="0" y="0" width="290" height="28" rx="14" fill="#0F1D3A" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1"/>
+      <circle class="pulse" cx="16" cy="14" r="4" fill="#10B981"/>
+      <text x="29" y="18.5" class="t-mono" font-size="11.5" fill="#7DD3FC" letter-spacing="0.7">ENGINEERING PROFILE • BATCH 2027</text>
+
+      <!-- Intro Headline -->
+      <text x="0" y="58" class="t-bold" font-size="22" fill="url(#abTitleGrad)">Hi, I&apos;m Deeksha S — AI &amp; Data Science Engineer</text>
+      <text x="0" y="81" class="t-reg" font-size="14" fill="#94A3B8">B.Tech in Artificial Intelligence &amp; Data Science • SMVITM, Udupi • CGPA: 8.04</text>
+
+      <!-- Pillar 1 -->
+      <rect x="0" y="100" width="684" height="58" rx="12" fill="#0F172A" fill-opacity="0.74" stroke="#38BDF8" stroke-opacity="0.26" stroke-width="1"/>
+      <rect x="0" y="100" width="4" height="58" rx="2" fill="#38BDF8"/>
+      <text x="18" y="123" class="t-semi" font-size="14.5" fill="#E0F2FE">Full-Stack ML &amp; AutoML Deployment</text>
+      <text x="18" y="144" class="t-reg" font-size="13" fill="#CBD5E1">16 ML models, 183 symbolic rules, 5-fold tuning, SHAP XAI, FastAPI &amp; React on Vercel &amp; Render.</text>
+
+      <!-- Pillar 2 -->
+      <rect x="0" y="168" width="684" height="58" rx="12" fill="#0F172A" fill-opacity="0.74" stroke="#A855F7" stroke-opacity="0.28" stroke-width="1"/>
+      <rect x="0" y="168" width="4" height="58" rx="2" fill="#A855F7"/>
+      <text x="18" y="191" class="t-semi" font-size="14.5" fill="#F3E8FF">Deep Learning &amp; Computer Vision Research</text>
+      <text x="18" y="212" class="t-reg" font-size="13" fill="#CBD5E1">ResNet50 &amp; Stratified 5-Fold CV achieving 99.29% Val Acc (English &amp; Kannada); conference paper submitted.</text>
+
+      <!-- Pillar 3 -->
+      <rect x="0" y="236" width="684" height="58" rx="12" fill="#0F172A" fill-opacity="0.74" stroke="#10B981" stroke-opacity="0.28" stroke-width="1"/>
+      <rect x="0" y="236" width="4" height="58" rx="2" fill="#10B981"/>
+      <text x="18" y="259" class="t-semi" font-size="14.5" fill="#D1FAE5">Software Testing &amp; QA Engineering</text>
+      <text x="18" y="280" class="t-reg" font-size="13" fill="#CBD5E1">STLC, functional &amp; regression testing, REST API verification with PyTest, Postman, Selenium &amp; Playwright.</text>
+
+      <!-- Pillar 4 -->
+      <rect x="0" y="304" width="684" height="52" rx="12" fill="#0F172A" fill-opacity="0.74" stroke="#818CF8" stroke-opacity="0.28" stroke-width="1"/>
+      <rect x="0" y="304" width="4" height="52" rx="2" fill="#818CF8"/>
+      <text x="18" y="326" class="t-semi" font-size="14.5" fill="#E0E7FF">Multilingual Communicator</text>
+      <text x="18" y="346" class="t-reg" font-size="13" fill="#CBD5E1">Fluent in English, Kannada &amp; Hindi — building accessible, real-world intelligent applications.</text>
+    </g>
+
+    <!-- RIGHT COLUMN: Animated Telemetry Sub-Panel -->
+    <g transform="translate(744, 34)">
+      <rect x="0" y="0" width="422" height="346" rx="16" fill="#0B1224" fill-opacity="0.88" stroke="#6366F1" stroke-opacity="0.40" stroke-width="1.2"/>
+
+      <!-- Window Header -->
+      <rect x="0" y="0" width="422" height="40" rx="16" fill="#111C36"/>
+      <rect x="0" y="24" width="422" height="16" fill="#111C36"/>
+      <line x1="0" y1="40" x2="422" y2="40" stroke="#334155" stroke-opacity="0.7" stroke-width="1"/>
+      <circle cx="20" cy="20" r="5" fill="#EF4444"/>
+      <circle cx="36" cy="20" r="5" fill="#F59E0B"/>
+      <circle cx="52" cy="20" r="5" fill="#10B981"/>
+      <text x="72" y="24" class="t-mono" font-size="12" fill="#94A3B8">deeksha.profile.yml</text>
+      <circle class="pulse" cx="342" cy="20" r="4" fill="#10B981"/>
+      <text x="352" y="24" class="t-mono" font-size="11" fill="#6EE7B7">ACTIVE</text>
+
+      <!-- Animated Metric Bars -->
+      <g transform="translate(22, 62)">
+        <text x="0" y="13" class="t-semi" font-size="13" fill="#E2E8F0">AI / ML &amp; Explainable AutoML</text>
+        <text x="378" y="13" text-anchor="end" class="t-mono" font-size="11.5" fill="#38BDF8">16 Models · SHAP</text>
+        <rect x="0" y="22" width="378" height="9" rx="4.5" fill="#1E293B"/>
+        <rect x="0" y="22" width="340" height="9" rx="4.5" fill="url(#barCyan)"/>
+        <g clip-path="url(#barClip1)">
+          <rect class="sweep1" x="0" y="22" width="95" height="9" fill="url(#shimmer)"/>
+        </g>
+
+        <text x="0" y="63" class="t-semi" font-size="13" fill="#E2E8F0">Deep Learning &amp; Research</text>
+        <text x="378" y="63" text-anchor="end" class="t-mono" font-size="11.5" fill="#F472B6">99.29% Val Acc</text>
+        <rect x="0" y="72" width="378" height="9" rx="4.5" fill="#1E293B"/>
+        <rect x="0" y="72" width="330" height="9" rx="4.5" fill="url(#barPink)"/>
+        <g clip-path="url(#barClip2)">
+          <rect class="sweep2" x="0" y="72" width="95" height="9" fill="url(#shimmer)"/>
+        </g>
+
+        <text x="0" y="113" class="t-semi" font-size="13" fill="#E2E8F0">Full-Stack &amp; QA Automation</text>
+        <text x="378" y="113" text-anchor="end" class="t-mono" font-size="11.5" fill="#6EE7B7">PyTest · Postman</text>
+        <rect x="0" y="122" width="378" height="9" rx="4.5" fill="#1E293B"/>
+        <rect x="0" y="122" width="318" height="9" rx="4.5" fill="url(#barGreen)"/>
+        <g clip-path="url(#barClip3)">
+          <rect class="sweep3" x="0" y="122" width="95" height="9" fill="url(#shimmer)"/>
+        </g>
+      </g>
+
+      <!-- Bottom Quick Stat Tiles -->
+      <g transform="translate(22, 218)">
+        <rect x="0" y="0" width="182" height="52" rx="10" fill="#16213A" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1"/>
+        <text x="14" y="20" class="t-mono" font-size="10.5" fill="#94A3B8">ACADEMICS</text>
+        <text x="14" y="40" class="t-semi" font-size="13.5" fill="#F8FAFC">SMVITM · CGPA 8.04</text>
+
+        <rect x="196" y="0" width="182" height="52" rx="10" fill="#16213A" stroke="#A855F7" stroke-opacity="0.30" stroke-width="1"/>
+        <text x="210" y="20" class="t-mono" font-size="10.5" fill="#94A3B8">LANGUAGES</text>
+        <text x="210" y="40" class="t-semi" font-size="13.5" fill="#E9D5FF">EN · KN · HI</text>
+
+        <rect x="0" y="64" width="378" height="44" rx="10" fill="#112238" stroke="#10B981" stroke-opacity="0.32" stroke-width="1"/>
+        <text x="14" y="83" class="t-mono" font-size="10" fill="#6EE7B7">FOCUS TRACKS</text>
+        <text x="14" y="100" class="t-semi" font-size="12.5" fill="#E2E8F0">AI / ML • Python • Data Science • Web Dev</text>
+      </g>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="416" rx="20" ry="20" fill="none" stroke="url(#abBorder)" stroke-width="1.6"/>
+</svg>

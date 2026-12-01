@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 268" width="1200" height="268" role="img" aria-label="Project 1: Automated Model Evaluation Framework (VisioAI)">
+  <defs>
+    <linearGradient id="p1Bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B18"/>
+      <stop offset="52%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1A1446"/>
+    </linearGradient>
+    <radialGradient id="p1Glow" cx="84%" cy="34%" r="42%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#6366F1" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#070B18" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="p1Border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.58"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.48"/>
+    </linearGradient>
+    <linearGradient id="p1Wave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="p1Bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <clipPath id="p1Clip"><rect x="0" y="0" width="1200" height="268" rx="20" ry="20"/></clipPath>
+  </defs>
+  <style>
+    .t-bold { font-family: 'Segoe UI', -apple-system, Roboto, Arial, sans-serif; font-weight: 800; }
+    .t-semi { font-family: 'Segoe UI', -apple-system, Roboto, Arial, sans-serif; font-weight: 600; }
+    .t-reg  { font-family: 'Segoe UI', -apple-system, Roboto, Arial, sans-serif; font-weight: 400; }
+    .t-mono { font-family: 'Cascadia Code', 'Fira Code', ui-monospace, monospace; font-weight: 600; }
+    .chip   { font-family: 'Segoe UI', -apple-system, Roboto, Arial, sans-serif; font-weight: 600; }
+    @keyframes p1Shift { 0% { transform: translateX(0px); } 100% { transform: translateX(-600px); } }
+    @keyframes p1Pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.38; } }
+    @keyframes p1BarA { 0%, 100% { width: 238px; } 50% { width: 266px; } }
+    @keyframes p1BarB { 0%, 100% { width: 212px; } 50% { width: 248px; } }
+    @keyframes p1BarC { 0%, 100% { width: 254px; } 50% { width: 274px; } }
+    .w { animation: p1Shift 15s linear infinite; }
+    .pulse { animation: p1Pulse 2.2s ease-in-out infinite; }
+    .ba { animation: p1BarA 4.2s ease-in-out infinite; }
+    .bb { animation: p1BarB 4.8s ease-in-out infinite; }
+    .bc { animation: p1BarC 3.9s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#p1Clip)">
+    <rect x="0" y="0" width="1200" height="268" fill="url(#p1Bg)"/>
+    <rect x="0" y="0" width="1200" height="268" fill="url(#p1Glow)"/>
+    <g class="w">
+      <path d="M0,236 C150,218 300,254 450,236 C600,218 750,254 900,236 C1050,218 1200,254 1350,236 C1500,218 1650,254 1800,236 L1800,268 L0,268 Z" fill="url(#p1Wave)"/>
+    </g>
+
+    <!-- Left Content -->
+    <rect x="34" y="24" width="276" height="26" rx="13" fill="#0F1D3A" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+    <circle class="pulse" cx="49" cy="37" r="4" fill="#38BDF8"/>
+    <text x="61" y="41.5" class="t-mono" font-size="11" fill="#7DD3FC" letter-spacing="0.6">01 • FULL-STACK AUTOML PLATFORM</text>
+
+    <text x="34" y="82" class="t-bold" font-size="24" fill="#F8FAFC">Automated Model Evaluation Framework (VisioAI)</text>
+
+    <text x="34" y="112" class="t-reg" font-size="14.5" fill="#CBD5E1">Glass-box AutoML comparing 16 ML algorithms against 100 classification &amp; 83 regression</text>
+    <text x="34" y="133" class="t-reg" font-size="14.5" fill="#CBD5E1">rules, paired with 5-fold RandomizedSearchCV tuning &amp; SHAP explainability.</text>
+
+    <rect x="34" y="150" width="772" height="42" rx="10" fill="#0F172A" fill-opacity="0.72" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1"/>
+    <rect x="34" y="150" width="4" height="42" rx="2" fill="#10B981"/>
+    <text x="48" y="176" class="t-semi" font-size="13.2" fill="#A7F3D0">PyTest QA guardrails • React 18 + Vite frontend on Vercel • Python + FastAPI backend on Render</text>
+
+    <!-- Tech Stack Pills -->
+    <g>
+      <rect x="34" y="206" width="88" height="28" rx="9" fill="#15223B" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1"/>
+      <text x="78.0" y="224.5" text-anchor="middle" class="chip" font-size="12" fill="#E0F2FE">React 18</text>
+      <rect x="130" y="206" width="58" height="28" rx="9" fill="#15223B" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1"/>
+      <text x="159.0" y="224.5" text-anchor="middle" class="chip" font-size="12" fill="#E0F2FE">Vite</text>
+      <rect x="196" y="206" width="80" height="28" rx="9" fill="#15223B" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1"/>
+      <text x="236.0" y="224.5" text-anchor="middle" class="chip" font-size="12" fill="#E0F2FE">FastAPI</text>
+      <rect x="284" y="206" width="73" height="28" rx="9" fill="#15223B" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1"/>
+      <text x="320.5" y="224.5" text-anchor="middle" class="chip" font-size="12" fill="#E0F2FE">Python</text>
+      <rect x="365" y="206" width="117" height="28" rx="9" fill="#15223B" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1"/>
+      <text x="423.5" y="224.5" text-anchor="middle" class="chip" font-size="12" fill="#E0F2FE">Scikit-Learn</text>
+      <rect x="490" y="206" width="58" height="28" rx="9" fill="#15223B" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1"/>
+      <text x="519.0" y="224.5" text-anchor="middle" class="chip" font-size="12" fill="#E0F2FE">SHAP</text>
+      <rect x="556" y="206" width="73" height="28" rx="9" fill="#15223B" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1"/>
+      <text x="592.5" y="224.5" text-anchor="middle" class="chip" font-size="12" fill="#E0F2FE">PyTest</text>
+      <rect x="637" y="206" width="73" height="28" rx="9" fill="#15223B" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1"/>
+      <text x="673.5" y="224.5" text-anchor="middle" class="chip" font-size="12" fill="#E0F2FE">Vercel</text>
+      <rect x="718" y="206" width="73" height="28" rx="9" fill="#15223B" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1"/>
+      <text x="754.5" y="224.5" text-anchor="middle" class="chip" font-size="12" fill="#E0F2FE">Render</text>
+    </g>
+
+    <!-- Right Animated Telemetry Card -->
+    <g transform="translate(840, 24)">
+      <rect x="0" y="0" width="326" height="220" rx="16" fill="#0B1224" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.34" stroke-width="1.2"/>
+      <text x="18" y="28" class="t-mono" font-size="11" fill="#7DD3FC" letter-spacing="0.7">DUAL-TRACK BENCHMARK ENGINE</text>
+      <circle class="pulse" cx="304" cy="24" r="4" fill="#10B981"/>
+
+      <!-- 3 Mini Stat Boxes -->
+      <rect x="18" y="42" width="90" height="52" rx="10" fill="#15223B" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1"/>
+      <text x="63" y="66" text-anchor="middle" class="t-bold" font-size="18" fill="#38BDF8">16</text>
+      <text x="63" y="84" text-anchor="middle" class="t-mono" font-size="9.5" fill="#94A3B8">ALGORITHMS</text>
+
+      <rect x="118" y="42" width="90" height="52" rx="10" fill="#15223B" stroke="#818CF8" stroke-opacity="0.34" stroke-width="1"/>
+      <text x="163" y="66" text-anchor="middle" class="t-bold" font-size="18" fill="#A5B4FC">183</text>
+      <text x="163" y="84" text-anchor="middle" class="t-mono" font-size="9.5" fill="#94A3B8">DOMAIN RULES</text>
+
+      <rect x="218" y="42" width="90" height="52" rx="10" fill="#15223B" stroke="#10B981" stroke-opacity="0.34" stroke-width="1"/>
+      <text x="263" y="66" text-anchor="middle" class="t-bold" font-size="18" fill="#6EE7B7">5-Fold</text>
+      <text x="263" y="84" text-anchor="middle" class="t-mono" font-size="9.5" fill="#94A3B8">RANDOM CV</text>
+
+      <!-- Animated Benchmark Bars -->
+      <text x="18" y="118" class="t-mono" font-size="10.5" fill="#CBD5E1">CatBoost / XGBoost Tuning</text>
+      <rect x="18" y="124" width="290" height="7" rx="3.5" fill="#1E293B"/>
+      <rect class="bc" x="18" y="124" width="266" height="7" rx="3.5" fill="url(#p1Bar)"/>
+
+      <text x="18" y="152" class="t-mono" font-size="10.5" fill="#CBD5E1">SHAP Feature Attribution</text>
+      <rect x="18" y="158" width="290" height="7" rx="3.5" fill="#1E293B"/>
+      <rect class="ba" x="18" y="158" width="248" height="7" rx="3.5" fill="#EC4899"/>
+
+      <text x="18" y="186" class="t-mono" font-size="10.5" fill="#CBD5E1">PyTest Safety Guardrails</text>
+      <rect x="18" y="192" width="290" height="7" rx="3.5" fill="#1E293B"/>
+      <rect class="bb" x="18" y="192" width="236" height="7" rx="3.5" fill="#10B981"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="266" rx="20" ry="20" fill="none" stroke="url(#p1Border)" stroke-width="1.6"/>
+</svg>
