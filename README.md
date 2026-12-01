@@ -19,7 +19,7 @@
 <!-- ======================================================================= -->
 <p align="center">
   <img src="https://img.shields.io/badge/STATUS-READY_TO_INNOVATE-10B981?style=for-the-badge&logo=rocket&logoColor=white" alt="Ready to Innovate" />
-  <img src="https://img.shields.io/badge/OPEN_TO-AI%2FML_%26_QA%2FSWE_OPPORTUNITIES-6366F1?style=for-the-badge&logo=target&logoColor=white" alt="Open to AI/ML & QA/Software Engineering Opportunities" />
+  <img src="https://img.shields.io/badge/OPEN_TO-AI%2C_ML%2C_Python_Development%2C_Data_Science_%26_Web_Development-6366F1?style=for-the-badge&logo=target&logoColor=white" alt="Open to AI, ML, Python Development, Data Science & Web Development" />
   <img src="https://img.shields.io/badge/CGPA-8.04_%7C_BATCH_2027-0EA5E9?style=for-the-badge&logo=academia&logoColor=white" alt="CGPA 8.04 | Batch of 2027" />
 </p>
 
