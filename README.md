@@ -11,7 +11,7 @@
 <!--                       ANIMATED TYPING SUBHEADLINE                       -->
 <!-- ======================================================================= -->
 <a href="https://github.com/deekshas07">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=950&color=38BDF8&center=true&vCenter=true&width=900&lines=B.Tech+AI+%26+Data+Science+(Batch+of+2027)+%7C+SMVITM+Udupi+(CGPA%3A+8.04);Building+Explainable+AutoML+%26+Deep+Learning+Systems;Engineering+Reliable+Full-Stack+Apps+%26+QA+Automation+Suites;Co-Founder+%E2%80%94+Ignite+AI+(SMVITM+AI+%26+DS+Club)" alt="Animated Tagline — Deeksha S" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=950&color=38BDF8&center=true&vCenter=true&width=900&lines=B.Tech+AI+%26+Data+Science+(Batch+of+2027)+%7C+SMVITM+Udupi+(CGPA%3A+8.04);Building+Explainable+AutoML+%26+Deep+Learning+Systems;Engineering+Reliable+Full-Stack+Apps+%26+QA+Automation+Suites" alt="Animated Tagline — Deeksha S" />
 </a>
 
 <!-- ======================================================================= -->
@@ -51,7 +51,7 @@
         <li>🧠 <b>Full-Stack ML &amp; AutoML Deployment:</b> I build end-to-end machine learning platforms combining symbolic rule engines, 5-fold hyperparameter optimization, SHAP explainability, FastAPI microservices, and React frontends deployed on Vercel &amp; Render.</li>
         <li>🔬 <b>Deep Learning Research:</b> Designed high-accuracy computer vision pipelines (<b>ResNet50</b>, Stratified 5-Fold CV) for multilingual Ayurvedic medicinal plant detection, with a conference paper submitted.</li>
         <li>🧪 <b>Software Testing &amp; QA Engineering:</b> Strong foundation across STLC, functional &amp; regression testing, REST API verification, and automated testing using <b>PyTest</b>, <b>Postman</b>, <b>Selenium</b>, and <b>Playwright</b>.</li>
-        <li>🤝 <b>Community &amp; Leadership:</b> Co-Founder of <b>Ignite AI</b> (SMVITM's departmental AI &amp; DS club) and a multilingual communicator fluent in English, Kannada, and Hindi.</li>
+        <li>🌐 <b>Multilingual Communicator:</b> Fluent in English, Kannada, and Hindi, passionate about accessible, real-world AI applications.</li>
       </ul>
     </td>
     <td width="43%" align="center" valign="middle">
@@ -162,13 +162,8 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌟 Leadership &amp; Recognition</h3>
+      <h3>🌟 Recognition &amp; Achievements</h3>
       <ul>
-        <li>
-          <b>Co-Founder — Ignite AI</b><br />
-          <i>Departmental AI &amp; Data Science Club, SMVITM (April 2026)</i><br />
-          Co-established the department's flagship student AI community to drive hands-on ML workshops, peer research, and collaborative engineering builds.
-        </li>
         <li>
           <b>2nd Runner-Up — COMEDKARES Innovation Hub</b><br />
           <i>Innovation &amp; Design Thinking Presentation, SMVITM</i><br />
@@ -186,10 +181,6 @@
         <li>
           <b>DevOps Essentials – From Code to Deployment</b><br />
           <i>AlgoOrbit Innovations Pvt. Ltd.</i>
-        </li>
-        <li>
-          <b>NPTEL Certification</b><br />
-          <i>National Programme on Technology Enhanced Learning</i>
         </li>
       </ul>
     </td>
