@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="1200" height="130" role="img" aria-label="Animated Footer Wave">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070B18"/>
+      <stop offset="50%" stop-color="#131B36"/>
+      <stop offset="100%" stop-color="#070B18"/>
+    </linearGradient>
+    <linearGradient id="fWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="fWave2" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.24"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect x="0" y="0" width="1200" height="130" rx="18" ry="18"/>
+    </clipPath>
+  </defs>
+  <style>
+    .ftitle { font-family: 'Segoe UI', -apple-system, Roboto, Arial, sans-serif; font-weight: 700; }
+    .fsub { font-family: 'Cascadia Code', 'Fira Code', ui-monospace, monospace; font-weight: 500; }
+    @keyframes fShift1 {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-600px); }
+    }
+    @keyframes fShift2 {
+      0% { transform: translateX(-600px); }
+      100% { transform: translateX(0px); }
+    }
+    .fw1 { animation: fShift1 13s linear infinite; }
+    .fw2 { animation: fShift2 18s linear infinite; }
+  </style>
+
+  <g clip-path="url(#fClip)">
+    <rect x="0" y="0" width="1200" height="130" fill="url(#fBg)"/>
+    <g class="fw1">
+      <path d="M0,48 C150,20 300,76 450,48 C600,20 750,76 900,48 C1050,20 1200,76 1350,48 C1500,20 1650,76 1800,48 L1800,0 L0,0 Z" fill="url(#fWave1)"/>
+    </g>
+    <g class="fw2">
+      <path d="M0,36 C150,62 300,12 450,36 C600,62 750,12 900,36 C1050,62 1200,12 1350,36 C1500,62 1650,12 1800,36 L1800,0 L0,0 Z" fill="url(#fWave2)"/>
+    </g>
+
+    <text x="600" y="78" text-anchor="middle" class="ftitle" font-size="18.5" fill="#F8FAFC">Thanks for stopping by — let&apos;s build intelligent, reliable systems together.</text>
+    <text x="600" y="105" text-anchor="middle" class="fsub" font-size="12.5" fill="#7DD3FC">DEEKSHA S • AI &amp; DATA SCIENCE • FULL-STACK &amp; QA ENGINEERING • UDUPI, INDIA</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="128" rx="18" ry="18" fill="none" stroke="#6366F1" stroke-opacity="0.38" stroke-width="1.4"/>
+</svg>
